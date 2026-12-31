@@ -1,4 +1,4 @@
-<?php
+<?php /** @noinspection PhpDeprecationInspection the replacement only finds blocks by identifier, not by ID */
 
 declare(strict_types=1);
 
