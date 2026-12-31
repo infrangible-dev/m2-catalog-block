@@ -15,6 +15,7 @@ use Infrangible\CatalogBlock\Model\BlockId;
 use Magento\Cms\Block\Block;
 use Magento\Cms\Model\Block as BlockModel;
 use Magento\Framework\DataObject\IdentityInterface;
+use Magento\Framework\Exception\LocalizedException;
 use Magento\Framework\View\Element\AbstractBlock;
 use Magento\Framework\View\Element\Context;
 
@@ -44,6 +45,7 @@ class SelectedBlock extends AbstractBlock implements IdentityInterface
      * Returns the content of the CMS block. Magento leaves out disabled blocks and those of other store views.
      *
      * @return string
+     * @throws LocalizedException
      */
     protected function _toHtml(): string
     {

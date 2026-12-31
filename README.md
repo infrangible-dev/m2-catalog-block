@@ -19,7 +19,8 @@ Magento can only show a CMS block above the products of a category. This module 
 - Pages in the full page cache are renewed when a selected block changes.
 - The blocks have the CSS classes `product-cms-block-top`, `product-cms-block-bottom` and `category-cms-block-bottom`.
 
-The attributes have the codes `landing_page` and `landing_page_footer`. If they already exist, they are used as they are.
+The attributes have the codes `landing_page` and `landing_page_footer`. If they already exist, they are used as they
+are.
 
 ## Requirements
 
