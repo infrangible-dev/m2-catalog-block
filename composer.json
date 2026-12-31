@@ -1,0 +1,47 @@
+{
+    "name": "infrangible/m2-catalog-block",
+    "description": "Shows CMS blocks above and below products and below the product list of categories, selected per product and category.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "keywords": [
+        "Magento",
+        "Magento 2",
+        "Adobe Commerce",
+        "CMS block",
+        "Product page",
+        "Category page",
+        "Landing page",
+        "SEO text"
+    ],
+    "homepage": "https://www.infrangible.dev/modules/catalog-block",
+    "authors": [
+        {
+            "name": "Andreas Knollmann",
+            "email": "a.knollmann@seak.dev",
+            "homepage": "https://www.seak.dev",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "fewedev/base": "~2.4.3",
+        "infrangible/m2-core": "~5.0.12",
+        "infrangible/m2-foundation": "~3.0.3",
+        "magento/framework": "~103.0.6",
+        "magento/module-catalog": "~104.0.6",
+        "magento/module-cms": "~104.0.6",
+        "magento/module-eav": "~102.1.6"
+    },
+    "autoload": {
+        "files": [
+            "src/registration.php"
+        ],
+        "psr-4": {
+            "Infrangible\\CatalogBlock\\": "src"
+        }
+    },
+    "require-dev": {
+        "infrangible/phpstan-magento": "~1.2.0"
+    }
+}
