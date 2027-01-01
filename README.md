@@ -22,6 +22,17 @@ Magento can only show a CMS block above the products of a category. This module 
 The attributes have the codes `landing_page` and `landing_page_footer`. If they already exist, they are used as they
 are.
 
+## Hyvä
+
+Hyvä themes are supported without another module.
+
+The styles are part of the styles of the theme, which have to be generated again after the installation:
+
+```bash
+bin/magento hyva:config:generate
+cd app/design/frontend/<Vendor>/<theme>/web/tailwind && npm run build
+```
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer

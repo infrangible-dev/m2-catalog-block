@@ -2,7 +2,7 @@
     "name": "infrangible/m2-catalog-block",
     "description": "Shows CMS blocks above and below products and below the product list of categories, selected per product and category.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "license": "MIT",
     "keywords": [
         "Magento",
